@@ -1,4 +1,4 @@
-# 📚 Book Reference Tracking System (Kitap Referansları Takip Otomasyonu)
+# 📚 Book Reference Tracking System: keep your books, authors and covers in one desktop app
 
 <p>
   <img src="https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white" />
@@ -10,6 +10,18 @@
 A desktop **book reference tracking** application built with **JavaFX** (FXML UI) and a
 **MySQL** backend. Users can sign up, log in, and manage a catalog of books — each with a
 title, author, and cover image.
+
+**English** · [Türkçe](README.tr.md)
+
+## What is this?
+
+Keeping track of the books you have read or want to cite gets messy fast. This desktop app gives every user their own account and opens a tidy catalog where each book has a title, an author and its cover picture, all stored safely in a MySQL database. It is a clear, compact example of a JavaFX app with screens built in FXML and data saved through JDBC.
+
+- **Personal accounts:** sign up once, then log in whenever you need the catalog.
+- **Visual catalog:** books are shown with their covers, not just as text.
+- **Real database:** MySQL keeps everything between sessions.
+
+![Your reading list in a desktop app](docs/images/how_it_works_en.svg)
 
 ---
 
@@ -23,6 +35,9 @@ title, author, and cover image.
 ---
 
 ## 🏗️ Architecture
+
+<details>
+<summary>Detailed architecture</summary>
 
 ```mermaid
 flowchart TD
@@ -39,6 +54,8 @@ flowchart TD
     Ctrl --> Methods
     Methods --> MySQL[("MySQL<br/>UserAccounts · books")]
 ```
+
+</details>
 
 ---
 
